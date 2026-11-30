@@ -22,3 +22,8 @@ button:focus-visible,a:focus-visible{outline:3px solid #f8d794;outline-offset:3p
 
 /* Speaker notes are private (printed script), so the Notes button is hidden */
 #notes-toggle,#speaker-notes{display:none!important}
+
+.memories-video{margin:2rem auto 0;max-width:1000px}
+.memories-video video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.memories-video figcaption{margin-top:.8rem;text-align:center;font-size:.85rem;opacity:.7}
+.gallery-grid:empty{display:none}

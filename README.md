@@ -42,6 +42,9 @@ const photos=[
 ```
 4. Commit to GitHub. The gallery will appear automatically.
 
+## Memories film
+The "Our Dinner Memories" section plays `videos/dinner-memories.mp4` (4:02, 720p, ~22 MB, with music "One Thread, Many Stories"). The poster image is `videos/dinner-memories-poster.jpg`. To replace the film, overwrite the file and keep the same name. Keep videos under about 50 MB so GitHub accepts them without warnings.
+
 ## Website assets
 The images for the Empty Chair, wheat, family memories, Memory Box, and Unity Garland are included. To replace an image, overwrite its corresponding file in `images/` using the same filename.
 
